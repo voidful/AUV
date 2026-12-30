@@ -6,6 +6,8 @@
 [![arXiv](https://img.shields.io/badge/Paper-2509.21968-b31b1b.svg?logo=arXiv&style=for-the-badge)](https://arxiv.org/abs/2509.21968)
 [![demo](https://img.shields.io/badge/Demo-Samples-orange.svg?logo=Github&style=for-the-badge)](https://swivid.github.io/AUV/)
 
+Encode one short clip by itself, then include it in a padded batch. Pass the original lengths and use the returned lengths to slice the valid tokens for each clip. Compare the token counts for the same recording. See the [AUV implementation](src) and [project configuration](pyproject.toml).
+
 ## Setup
 ```bash
 pip install auv
